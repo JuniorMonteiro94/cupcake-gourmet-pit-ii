@@ -8,117 +8,33 @@ Cada requisito recebeu um identificador iniciado por RNF para facilitar sua loca
 
 2. Resumo dos requisitos
 
-ID
+ID  Requisito  Categoria  Prioridade
 
-Requisito
+RNF01  Interface simples e consistente  Usabilidade  Alta
 
-Categoria
+RNF02  Layout responsivo  Responsividade  Alta
 
-Prioridade
+RNF03  Acessibilidade básica  Usabilidade  Média
 
-RNF01
+RNF04  Proteção das senhas  Segurança  Alta
 
-Interface simples e consistente
+RNF05  Controle de acesso  Segurança  Alta
 
-Usabilidade
+RNF06  Uso responsável dos dados  Segurança  Alta
 
-Alta
+RNF07  Validação dos dados  Confiabilidade  Alta
 
-RNF02
+RNF08  Integridade do banco de dados  Dados  Alta
 
-Layout responsivo
+RNF09  Tratamento de erros  Confiabilidade  Alta
 
-Responsividade
+RNF10  Tempo de resposta  Desempenho  Média
 
-Alta
+RNF11  Compatibilidade com navegadores  Compatibilidade  Média
 
-RNF03
+RNF12  Organização do código  Manutenção  Média
 
-Acessibilidade básica
-
-Usabilidade
-
-Média
-
-RNF04
-
-Proteção das senhas
-
-Segurança
-
-Alta
-
-RNF05
-
-Controle de acesso
-
-Segurança
-
-Alta
-
-RNF06
-
-Uso responsável dos dados
-
-Segurança
-
-Alta
-
-RNF07
-
-Validação dos dados
-
-Confiabilidade
-
-Alta
-
-RNF08
-
-Integridade do banco de dados
-
-Dados
-
-Alta
-
-RNF09
-
-Tratamento de erros
-
-Confiabilidade
-
-Alta
-
-RNF10
-
-Tempo de resposta
-
-Desempenho
-
-Média
-
-RNF11
-
-Compatibilidade com navegadores
-
-Compatibilidade
-
-Média
-
-RNF12
-
-Organização do código
-
-Manutenção
-
-Média
-
-RNF13
-
-Versionamento do projeto
-
-Organização
-
-Média
+RNF13  Versionamento do projeto  Organização  Média
 
 3. Usabilidade e responsividade
 
