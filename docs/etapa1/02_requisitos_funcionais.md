@@ -8,125 +8,35 @@ Cada requisito recebeu um identificador iniciado por RF, seguido de um número. 
 
 2. Resumo dos requisitos
 
-ID
+ID  Requisito  Usuário  Prioridade
 
-Requisito
+RF01  Consultar catálogo de produtos  Cliente  Alta
 
-Usuário
+RF02  Visualizar detalhes do produto  Cliente  Média  
 
-Prioridade
+RF03  Cadastrar cliente  Cliente  Alta
 
-RF01
+RF04  Realizar login e logout  Cliente e administrador  Alta
 
-Consultar catálogo de produtos
+RF05  Gerenciar carrinho de compras  Cliente  Alta
 
-Cliente
+RF06  Informar endereço de entrega  Cliente  Alta
 
-Alta
+RF07  Finalizar pedido  Cliente  Alta
 
-RF02
+RF08  Registrar pagamento simulado  Cliente  Alta
 
-Visualizar detalhes do produto
+RF09  Consultar histórico de pedidos  Cliente  Média
 
-Cliente
+RF10  Acompanhar status do pedido  Cliente  Alta
 
-Média
+RF11  Gerenciar produtos  Administrador  Alta
 
-RF03
+RF12  Consultar pedidos recebidos  Administrador  Alta
 
-Cadastrar cliente
+RF13  Atualizar status do pedido  Administrador  Alta
 
-Cliente
-
-Alta
-
-RF04
-
-Realizar login e logout
-
-Cliente e administrador
-
-Alta
-
-RF05
-
-Gerenciar carrinho de compras
-
-Cliente
-
-Alta
-
-RF06
-
-Informar endereço de entrega
-
-Cliente
-
-Alta
-
-RF07
-
-Finalizar pedido
-
-Cliente
-
-Alta
-
-RF08
-
-Registrar pagamento simulado
-
-Cliente
-
-Alta
-
-RF09
-
-Consultar histórico de pedidos
-
-Cliente
-
-Média
-
-RF10
-
-Acompanhar status do pedido
-
-Cliente
-
-Alta
-
-RF11
-
-Gerenciar produtos
-
-Administrador
-
-Alta
-
-RF12
-
-Consultar pedidos recebidos
-
-Administrador
-
-Alta
-
-RF13
-
-Atualizar status do pedido
-
-Administrador
-
-Alta
-
-RF14
-
-Consultar clientes cadastrados
-
-Administrador
-
-Média
+RF14  Consultar clientes cadastrados  Administrador  Média
 
 3. Requisitos do cliente
 
